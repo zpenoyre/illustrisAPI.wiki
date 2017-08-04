@@ -40,8 +40,8 @@ Let's pull out the velocity dispersion of stars in every subhalo and their DM ma
     galaxyMassType=iApi.getSubhaloField('SubhaloMassType') # the mass of each different particle type in a galaxy (N_sub x 6 values, see getGalaxyData for more info on particle types)
     primarySubhalos=iApi.getHaloField('GroupFirstSub') # the subhalo number of the primary subhalo in each halo (N_halo values)
 
-   velDisp=galaxyVelDisp[primarySubhalos] #velocity dispersion of primary subhalos
-   mDM=galaxyMassType[primarySubhalos,1] #total dark matter mass of primary subhalos
+    velDisp=galaxyVelDisp[primarySubhalos] #velocity dispersion of primary subhalos
+    mDM=galaxyMassType[primarySubhalos,1] #total dark matter mass of primary subhalos
     
 
 
