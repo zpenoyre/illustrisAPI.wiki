@@ -36,12 +36,21 @@ A numpy array, each one containing the data for a specific field for all halos/s
 
 Let's pull out the velocity dispersion of stars in every subhalo and their DM mass, and then restrict ourselves to only looking at the primary subhalo in each halo (i.e. the most massive galaxy in each group).
 
-    galaxyVelDisp=iApi.getSubhaloField('SubhaloVelDisp') # the velocity dispersion (N_sub values)
-    galaxyMassType=iApi.getSubhaloField('SubhaloMassType') # the mass of each different particle type in a galaxy (N_sub x 6 values, see getGalaxyData for more info on particle types)
-    primarySubhalos=iApi.getHaloField('GroupFirstSub') # the subhalo number of the primary subhalo in each halo (N_halo values)
+    # the velocity dispersion (N_sub values)
+    galaxyVelDisp=iApi.getSubhaloField('SubhaloVelDisp')
 
-    velDisp=galaxyVelDisp[primarySubhalos] #velocity dispersion of primary subhalos
-    mDM=galaxyMassType[primarySubhalos,1] #total dark matter mass of primary subhalos
+    # the mass of each different particle type in a galaxy (N_sub x 6 values, see getGalaxyData for more info on particle types)
+    galaxyMassType=iApi.getSubhaloField('SubhaloMassType') 
+
+    # the subhalo number of the primary subhalo in each halo (N_halo values)
+    primarySubhalos=iApi.getHaloField('GroupFirstSub') 
+
+
+    #velocity dispersion of primary subhalos
+    velDisp=galaxyVelDisp[primarySubhalos]
+
+    #total dark matter mass of primary subhalos 
+    mDM=galaxyMassType[primarySubhalos,1] 
     
 
 
