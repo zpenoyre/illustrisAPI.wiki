@@ -16,17 +16,17 @@ Be warned, that file only contains the fields you already requested. If you deci
 
 Let's say I know I'm going to want the masses of all subhalos, as well as their positions, between redshift z=1 (snapshot 85) and z=0 (snapshot 135). I could save them in a directory '~/Users/Zephyr/Data/IllustrisCatalogs/' using:
 
-   for snapNum in np.arange(85,136):
-     iApi.getSubhaloField('SubhaloMassType',snapshot=snapNum,
-       fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloMassType.'+str(snapNum) ) # the '.hdf5' is added automatically
-     iApi.getSubhaloField('SubhaloPos',snapshot=snapNum,
-       fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloPos.'+str(snapNum) )
+    for snapNum in np.arange(85,136):
+      iApi.getSubhaloField('SubhaloMassType',snapshot=snapNum,
+        fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloMassType.'+str(snapNum) ) # the '.hdf5' is added automatically
+      iApi.getSubhaloField('SubhaloPos',snapshot=snapNum,
+        fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloPos.'+str(snapNum) )
 
 Now the data's all saved in those files, and if I want the data for a particular snapshot, say 100, i can use:
 
-   masses=iApi.getSubhaloField('SubhaloMassType',snapshot=100,rewriteFile=0,
-            fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloMassType.100' )
-   positions=iApi.getSubhaloField('SubhaloMassType',snapshot=100,rewriteFile=0,
-               fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloPos.100' )
+    masses=iApi.getSubhaloField('SubhaloMassType',snapshot=100,rewriteFile=0,
+             fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloMassType.100' )
+    positions=iApi.getSubhaloField('SubhaloMassType',snapshot=100,rewriteFile=0,
+                fileName='~/Users/Zephyr/Data/IllustrisCatalogs/SubhaloPos.100' )
       
 And voila, instant access to that data, without needing to reconnect to the internet, and because I only downloaded the fields I care about the files are manageably sized!
