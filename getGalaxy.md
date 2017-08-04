@@ -26,11 +26,10 @@ See below for an example
 
 **snapshot** - which snapshot (moment in time) to pull data from
 
+The following two parameters are discussed in more detail [here.](https://github.com/zpenoyre/illustrisAPI/wiki/Saving-to-file)
 **fileName** - generally data is stored to 'tempGal.hdf5' and overwritten frequently, but you can specify a file name and it will save to there
 
 **rewriteFile** - if this is equal to 0 then the program will try and pull data from the file specified by **fileName** rather than re-downloading. This can save time, especially for galaxies which are large or you will work on frequently, but you will only be able to access fields you originally requested
-
-There's a separate example showing the use of saving to a file HERE (except I haven't written it yet)
 
 **getHalo** - Instead of pulling all the data in a subhalo you can set this to 1 to get all particle data in a halo. Roughly speaking a galaxy is synonymous with a subhalo and a cluster with a halo (don't @ me) so the data may be large!
 
