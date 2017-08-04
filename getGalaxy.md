@@ -1,5 +1,6 @@
 # getGalaxy()
-    getGalaxy(whichGalaxy, fields, simulation='Illustris-1', snapshot=135, fileName='tempGal',rewriteFile=1, getHalo=0)
+    getGalaxy(whichGalaxy, fields, simulation='Illustris-1', snapshot=135,
+      fileName='tempGal',rewriteFile=1, getHalo=0)
 
 This pulls particle data for a particular galaxy for a list of specified fields and particle types. To be more exact it downloads, opens and returns data from a hdf5 file.
 
@@ -29,6 +30,8 @@ See below for an example
 
 **rewriteFile** - if this is equal to 0 then the program will try and pull data from the file specified by **fileName** rather than re-downloading. This can save time, especially for galaxies which are large or you will work on frequently, but you will only be able to access fields you originally requested
 
+There's a separate example showing the use of saving to a file HERE (except I haven't written it yet)
+
 **getHalo** - Instead of pulling all the data in a subhalo you can set this to 1 to get all particle data in a halo. Roughly speaking a galaxy is synonymous with a subhalo and a cluster with a halo (don't @ me) so the data may be large!
 
 ## Outputs:
@@ -37,4 +40,24 @@ A list of numpy arrays, each one containing the data for a specific field for al
 
 ## Example:
 
-To-do
+Let's pull out the stellar masses, positions, velocities and gas coordinates and temperatures for particles in a galaxy at redshift z=1 (snapshot 85) in illustris 3
+
+    #define the fields we want
+    fields=[
+      [4,'Masses'], # star mass (N_star values)
+      [4,'Coordinates'], # star position (N_star x 3 values)
+      [4,'Velocities'], # star velocity (N_star x 3 values)
+      [0,'Coordinates'], # gas position (N_gas x 3 values)
+      [0,'InternalEnergy'] # gas temperature, after a simple conversion (N_gas x 3 values)
+    ]
+    
+    #get the data
+    galaxyData=iApi.getGalaxy(100, fields, simulation='Illustris-3', snapshot=85)
+
+    #split the data into seperate numpy arrays (also a good time to fix units!)
+    mStar=galaxyData[0][:]
+    rStar=galaxyData[1][:,:] #don't forget this is a 2d array
+    vStar=galaxyData[2][:,:]
+    rGas=galaxyData[3][:,:]
+    uGas=galaxyData[4][:]
+
