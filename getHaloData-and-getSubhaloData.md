@@ -22,4 +22,4 @@ These two commands are effectively identical. They have the same input and outpu
 
 ## Outputs
 
-A dictionary of data, with an entry for each field (with field names from section 2. of [this page](http://www.illustris-project.org/data/docs/specifications/)
+A dictionary of data, with an entry for each field (with field names from section 2. of [this page](http://www.illustris-project.org/data/docs/specifications/) )
