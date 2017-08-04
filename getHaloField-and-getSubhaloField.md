@@ -8,7 +8,7 @@ and
 
 Returns the data from one field for every halo/subhalo in a given snapshot.
 
-These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups')
+These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups'). See PAGEIHAVENTMADEYET for more on the naming conventions used.
 
 ## Inputs:
 
