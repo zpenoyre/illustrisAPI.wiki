@@ -6,6 +6,8 @@ and
 
     getSubhaloField(field,simulation='Illustris-1',snapshot=135,fileName='tempCat',rewriteFile=1)
 
+Returns the data from one field for every halo/subhalo in a given snapshot.
+
 These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups')
 
 ## Inputs:
