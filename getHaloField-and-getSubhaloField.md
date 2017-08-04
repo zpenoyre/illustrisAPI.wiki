@@ -6,7 +6,7 @@ and
 
    getSubhaloField(field,simulation='Illustris-1',snapshot=135,fileName='tempCat',rewriteFile=1)
 
-These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'clusters')
+These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups')
 
 ## Inputs:
 
@@ -21,6 +21,7 @@ See below for an example
 
 **snapshot** - which snapshot (moment in time) to pull data from
 
+**fileName** - generally data is stored to 'tempGal.hdf5' and overwritten frequently, but you can specify a file name and it will save to there
 
 **rewriteFile** - if this is equal to 0 then the program will try and pull data from the file specified by 
 **fileName** rather than re-downloading. This can save time, especially for galaxies which are large or you will work on frequently, but you will only be able to access fields you originally requested
@@ -33,25 +34,14 @@ A numpy array, each one containing the data for a specific field for all halos/s
 
 ## Example:
 
-Let's pull out the velocity dispersion of stars in every subhalo and their DM mass, and then restrict ourselves to only looking at the primary subhalo in each halo (i.e. the most massive galaxy in each group)
+Let's pull out the velocity dispersion of stars in every subhalo and their DM mass, and then restrict ourselves to only looking at the primary subhalo in each halo (i.e. the most massive galaxy in each group).
 
-    #define the fields we want
-    fields=[
-      [4,'Masses'], # star mass (N_star values)
-      [4,'Coordinates'], # star position (N_star x 3 values)
-      [4,'Velocities'], # star velocity (N_star x 3 values)
-      [0,'Coordinates'], # gas position (N_gas x 3 values)
-      [0,'InternalEnergy'] # gas temperature, after a simple conversion (N_gas x 3 values)
-    ]
+    galaxyVelDisp=iApi.getSubhaloField('SubhaloVelDisp') # the velocity dispersion (N_sub values)
+    galaxyMassType=iApi.getSubhaloField('SubhaloMassType') # the mass of each different particle type in a galaxy (N_sub x 6 values, see getGalaxyData for more info on particle types)
+    primarySubhalos=iApi.getHaloField('GroupFirstSub') # the subhalo number of the primary subhalo in each halo (N_halo values)
+
+   velDisp=galaxyVelDisp[primarySubhalos] #velocity dispersion of primary subhalos
+   mDM=galaxyMassType[primarySubhalos,1] #total dark matter mass of primary subhalos
     
-    #get the data
-    galaxyData=iApi.getGalaxy(100, fields, simulation='Illustris-3', snapshot=85)
-
-    #split the data into seperate numpy arrays (also a good time to fix units!)
-    mStar=galaxyData[0][:]
-    rStar=galaxyData[1][:,:] #don't forget this is a 2d array
-    vStar=galaxyData[2][:,:]
-    rGas=galaxyData[3][:,:]
-    uGas=galaxyData[4][:]
 
 
