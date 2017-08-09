@@ -5,7 +5,7 @@ Ideally, eventually, I'll have tools ready for you to track the whole merger his
 
 That's not to say it's not useful, it's just not finished. For a specific subhalo it returns where and when to find the main progenitor at earlier times. It does not go forward in time however, so it's most useful used on z=0 (snapshot=135) subhalos.
 
-    getTree(whichSubhalo, simulation='Illustris-1', snapshot=135)
+    iApi.getTree(whichSubhalo, simulation='Illustris-1', snapshot=135)
 
 ## Inputs
 
