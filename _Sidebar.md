@@ -2,6 +2,9 @@
 
 **General Concepts**
 
+[Intro to the Data](https://github.com/zpenoyre/illustrisAPI/wiki/Intro-To-The-Data)
+An overview of the structure of the data and how best to use it
+
 [Installing and troubleshooting](https://github.com/zpenoyre/illustrisAPI/wiki/Installing-and-troubleshooting)
 Quick rundown of what's needed to run the package and some common problems
 
