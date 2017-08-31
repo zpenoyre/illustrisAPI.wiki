@@ -1,27 +1,37 @@
 [**Home**](https://github.com/zpenoyre/illustrisAPI/wiki)
 
-**Commands**
+**General Concepts**
 
-[getGalaxy](https://github.com/zpenoyre/illustrisAPI/wiki/getGalaxy)
-
-[getHaloData](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloData-and-getSubhaloData)
-
-[getSubhaloData](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloData-and-getSubhaloData)
-
-[getHaloField](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloField-and-getSubhaloField)
-
-[getSubhaloField](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloField-and-getSubhaloField)
-
-[getSimData](https://github.com/zpenoyre/illustrisAPI/wiki/getSimData-and-getSnapData)
-
-[getSnapData](https://github.com/zpenoyre/illustrisAPI/wiki/getSimData-and-getSnapData)
-
-[getTree](https://github.com/zpenoyre/illustrisAPI/wiki/getTree)
-
-**Other Tools**
+[Unit Conversion](https://github.com/zpenoyre/illustrisAPI/wiki/Unit-Conversions)
+All values returned are converted to a user-specified unit system (default SI)
 
 [Naming Conventions](https://github.com/zpenoyre/illustrisAPI/wiki/Naming-Conventions)
 
-[Unit Conversion](https://github.com/zpenoyre/illustrisAPI/wiki/Unit-Conversions)
-
 [Saving to File](https://github.com/zpenoyre/illustrisAPI/wiki/Saving-to-file)
+To save some download time data can be saved to file and accessed offline
+
+**Commands**
+
+[getGalaxy](https://github.com/zpenoyre/illustrisAPI/wiki/getGalaxy)
+Returns some properties of particles in a galaxy (i.e. a subhalo)
+
+[getSubhaloData](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloData-and-getSubhaloData)
+Returns all properties of a particular subhalo
+
+[getHaloData](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloData-and-getSubhaloData)
+Returns all properties of a particular halo
+
+[getSubhaloField](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloField-and-getSubhaloField)
+Returns a single property of all subhalos
+
+[getHaloField](https://github.com/zpenoyre/illustrisAPI/wiki/getHaloField-and-getSubhaloField)
+Returns a single property of all halos
+
+[getSimData](https://github.com/zpenoyre/illustrisAPI/wiki/getSimData-and-getSnapData)
+Returns general properties of a given simulation (including a conversion table for times, redshifts and snapshot numbers)
+
+[getSnapData](https://github.com/zpenoyre/illustrisAPI/wiki/getSimData-and-getSnapData)
+Returns general properties for a given snapshot
+
+[getTree](https://github.com/zpenoyre/illustrisAPI/wiki/getTree)
+Returns the main progenitors of a subhalo (WORK IN PROGRESS)
