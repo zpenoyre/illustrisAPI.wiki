@@ -1,4 +1,4 @@
-The package now does all unit conversions for you. You can change it with 
+The package now does all unit conversions for you. You can change unit systems with 
 
      iApi.setUnits()
 
