@@ -32,7 +32,7 @@ The following two parameters are discussed in more detail [here!](https://github
 
 ## Outputs:
 
-A numpy array, each one containing the data for a specific field for all halos/subhalos
+A numpy array containing the data for a specific field for all halos/subhalos
 
 ## Example:
 
