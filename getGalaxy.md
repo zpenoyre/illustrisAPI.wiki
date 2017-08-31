@@ -54,7 +54,7 @@ Let's pull out the stellar masses, positions, velocities and gas coordinates and
     #get the data
     galaxyData=iApi.getGalaxy(100, fields, simulation='Illustris-3', snapshot=85)
 
-    #split the data into seperate numpy arrays (also a good time to fix units!)
+    #split the data into seperate numpy arrays
     mStar=galaxyData[0][:]
     rStar=galaxyData[1][:,:] #don't forget this is a 2d array
     vStar=galaxyData[2][:,:]
