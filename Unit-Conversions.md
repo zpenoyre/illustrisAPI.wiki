@@ -1,6 +1,6 @@
 The package now does all unit conversions for you. You can change it with 
 
-   iApi.setUnits()
+     iApi.setUnits()
 
 The default is now "SI", but also available are "cgs", "Cosmology" (M_sun, kpc, Gyr, kms-1) and "Zephyr" (same as before but with kpc Gyr-1).
 
