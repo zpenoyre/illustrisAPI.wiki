@@ -2,6 +2,9 @@
 
 **General Concepts**
 
+[Installing and troubleshooting](https://github.com/zpenoyre/illustrisAPI/wiki/Installing-and-troubleshooting)
+Quick rundown of what's needed to run the package and some common problems
+
 [Unit Conversion](https://github.com/zpenoyre/illustrisAPI/wiki/Unit-Conversions)
 All values returned are converted to a user-specified unit system (default SI)
 
