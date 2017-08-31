@@ -19,3 +19,9 @@
 [getTree](https://github.com/zpenoyre/illustrisAPI/wiki/getTree)
 
 **Other Tools**
+
+[Naming Conventions](https://github.com/zpenoyre/illustrisAPI/wiki/Naming-Conventions)
+
+[Unit Conversion](https://github.com/zpenoyre/illustrisAPI/wiki/Unit-Conversions)
+
+[Saving to File](https://github.com/zpenoyre/illustrisAPI/wiki/Saving-to-file)
