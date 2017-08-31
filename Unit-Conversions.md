@@ -8,7 +8,8 @@ All values returned, by any function will now be in these units.
 
 Physical coordinates are used throughout (though can be converted using the value for the scale factor at a given time/snapshot from getSimData() ).
 
-Exceptions: 
+**Exceptions: **
+
 -The units used in getSimData are unchanged (boxsize in comoving kpc/h, masses in M_sun and time in Gyr).
 
 -Magnitudes are not converted to luminosities.
