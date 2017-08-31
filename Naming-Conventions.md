@@ -9,10 +9,12 @@ I've tried my best not to add to the confusion, but here are a few quick caveats
 In the most basic terms you can take *subhalo* to mean a galaxy and *halo* to mean a group/cluster of galaxies. These are hopefully the ONLY terms I use to refer to these objects (though synonyms proliferate throughout the literature!).
 
 *Subhalos* (sometimes called subgroups)
+
  These are self-gravitating objects which, if massive enough host a central aglomeration of stars (i.e. what we might blazenly call a galaxy), whilst extending out significantly further and hosting significant amounts of dark matter and circumgalactic gas.
 
 
 *Halos* (sometimes called groups)
+
  Larger self gravitating objects, containing many subhalos (ideally one for each galaxy and satellite galaxy).
 
 Most halos will have numerous subhalos, but even if not any significantly sized galaxy should be in it's own subhalo (itself in a larger halo). I.e. if you want a galaxy, look for a subhalo!
