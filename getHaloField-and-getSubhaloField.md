@@ -8,13 +8,13 @@ and
 
 Returns the data from one field for every halo/subhalo in a given snapshot.
 
-These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups'). See PAGEIHAVENTMADEYET for more on the naming conventions used.
+These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups'). See [this page](https://github.com/zpenoyre/illustrisAPI/wiki/Naming-Conventions) for more on the naming conventions used.
 
 ## Inputs:
 
 **field** - A SINGLE STRING of naming the one field to be returned.
 
-It's a quirk I'm yet to solve that you can't yet pull multiple fields at once. This means for every field you want (e.g. the half mass radius of every subhalo ('SubhaloHalfmassRad') or the total mass of all black holes in the group ('GroupBHMass')) you'll have to call them command.
+It's a quirk I'm yet to solve that you can't yet pull multiple fields at once. This means for every field you want (e.g. the half mass radius of every subhalo ('SubhaloHalfmassRad') or the total mass of all black holes in the group ('GroupBHMass')) you'll have to call the command seperately.
 
 The fields can be found in section 2. of [this page](http://www.illustris-project.org/data/docs/specifications/).
 See below for an example
