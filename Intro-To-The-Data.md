@@ -55,12 +55,15 @@ It is possible to track most subhalos with these tools (see getTree) but it's no
 These tools are not very prescriptive, there's a whole bunch of ways to go cavorting through this data, but here's a rough idea of the workflow I had in mind while I built them (because it's the one I use for my own work).
 
 -Step 1. Identify the interesting galaxies: This means looking at the halo and subhalo catalogs for galaxies with interesting properties. E.g. small galaxies with giant black holes. While it may be interesting to look at the properties of a whole population of galaxies ideally we can whittle this down to a few hundred (or thousand, or dozen depending on how intensive you plan to make the next steps) of particular interest.
+
 Relevant commands: getHaloField, getSubhaloField
 
 -Step 2. Analyze a handful: Now we pull out the particle data for these galaxies. Maybe make some plots of the gas and stellar components. Maybe calculate some new bulk properties not in the group catalog (i.e. net in/outflow rate of gas).
+
 Relevant commands: getGalaxy
 
 -Step 3. Trace them through time: This step is more relevant to some projects than others, but for lot's of these we want to see how these properties developed. Thus we can trace this galaxy back in time, see when and how its BH grows and whether anything about it's history is unusual.
+
 Relevant commands: getTree
 
 And there's your paper, the growth of super massive black holes in low mass galaxies, and you never had to ssh into anything or spend a stipend on hard drives to hold all the data. (Side note: not sure if anyone's done the above example with Illustris data, would tickle me if someone did though!)
