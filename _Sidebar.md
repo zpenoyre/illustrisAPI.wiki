@@ -12,6 +12,7 @@ Quick rundown of what's needed to run the package and some common problems
 All values returned are converted to a user-specified unit system (default SI)
 
 [Naming Conventions](https://github.com/zpenoyre/illustrisAPI/wiki/Naming-Conventions)
+OLD! - most useful information moved to _Intro to Data_
 
 [Saving to File](https://github.com/zpenoyre/illustrisAPI/wiki/Saving-to-file)
 To save some download time data can be saved to file and accessed offline
