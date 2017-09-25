@@ -40,4 +40,4 @@ Returns general properties of a given simulation (including a conversion table f
 Returns general properties for a given snapshot
 
 [getTree](https://github.com/zpenoyre/illustrisAPI/wiki/getTree)
-Returns the main progenitors of a subhalo (WORK IN PROGRESS)
+Returns the indexes needed to follow the galaxy, and it's mergers, across time
