@@ -8,7 +8,7 @@ and
 
 Returns the data from one field for every halo/subhalo in a given snapshot.
 
-These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups'). See [this page](https://github.com/zpenoyre/illustrisAPI/wiki/Naming-Conventions) for more on the naming conventions used.
+These two commands are near identical, so I'm going to detail them both here. They have the same input and output, except one deals with halos (roughly speaking 'groups/ clusters') and the other with the subhalos in those halos (the 'galaxies' in those 'groups'). See [Intro to the Data](https://github.com/zpenoyre/illustrisAPI/wiki/Intro-To-The-Data) (or [Naming Conventions](https://github.com/zpenoyre/illustrisAPI/wiki/Naming-Conventions)) for more on the data structure/ naming conventions used.
 
 ## Inputs:
 
